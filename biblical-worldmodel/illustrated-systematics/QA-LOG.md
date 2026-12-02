@@ -206,3 +206,14 @@ BWM-IS-09 Closed Self-Interest: The Root of Sin (ST-3), built by thinx-muse in t
 Disposition: BWM-IS-09 is graphic-draft, QA logged, awaiting JD's review on the draft PR. Publication only on JD's approval.
 
 Human-Curated, AI-Enabled (HCAE)
+## Addendum 14, 2026-12-02: BWM-IS-09 approved and published
+
+JD approved everything presented for BWM-IS-09 in the Systematics Illustrated chat on 2026-12-02 ("All to this point approved", given on the presented draft with the plate shown): the doctrine, the two observations recorded in addendum 13 (the panel 8 caption letter and the panel 5 crowned king figure), and publication. Publication followed the BWM-IS-06 to BWM-IS-08 pattern.
+
+1. On this branch: SERIES-INDEX.md and ASSET-MANIFEST.csv moved to published (Pages, 2026-12-02; PR #36), with the approval recorded as JD approval, Systematics Illustrated chat 2026-12-02, and the live URL entered in the manifest. PANEL-SCRIPT.md status and its JD disposition item are marked complete. NARRATIVE.md status, claim register review column, and editorial record updated to JD-approved and published, with the addendum 13 observations noted as approved with the volume.
+2. The draft PR is marked ready and merged on the strength of that approval, verified by readback against main.
+3. On main, following the merge: the plate image is published at docs/illustrated-systematics/images/is-09.jpg (the revision 1 plate itself, 1249078 bytes), the volume page at docs/illustrated-systematics/bwm-is-09.html (panel-by-panel transcription and companion narrative, on the series page pattern), an entry added to docs/illustrated-systematics/index.html, and Next links to BWM-IS-09 added to the BWM-IS-08 page. The live page is verified after the Pages build.
+
+Disposition: BWM-IS-09, "Closed Self-Interest: The Root of Sin", is published. Live at https://jdlongmire.github.io/oddxian-apologetics/illustrated-systematics/bwm-is-09.html
+
+Human-Curated, AI-Enabled (HCAE)

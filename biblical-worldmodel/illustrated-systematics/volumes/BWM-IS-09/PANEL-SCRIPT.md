@@ -1,6 +1,6 @@
 # BWM-IS-09 | Closed Self-Interest: The Root of Sin
 
-**Status:** Graphic-draft, awaiting JD review (weekly volume run, 2026-12-01). **Graphic footer:** oddXian.com | BWM-IS-09. Narrator: glasses, bald, white goatee, clean-shaven upper lip, purple shirt (style guide palette rotation: IS-02 red, IS-00 purple, IS-03 blue, IS-04 green, IS-05 burgundy, IS-06 slate, IS-07 charcoal, IS-08 red, IS-09 purple). Ten panels, navy/gold/parchment, 1280x1920. Host in header and closing panel only, never in body panels 1 to 9. No depiction of God the Father or of any divine Person; divine presence is shown by light only.
+**Status:** Published 2026-12-02 on JD's approval (weekly volume run, 2026-12-01; PR #36). **Graphic footer:** oddXian.com | BWM-IS-09. Narrator: glasses, bald, white goatee, clean-shaven upper lip, purple shirt (style guide palette rotation: IS-02 red, IS-00 purple, IS-03 blue, IS-04 green, IS-05 burgundy, IS-06 slate, IS-07 charcoal, IS-08 red, IS-09 purple). Ten panels, navy/gold/parchment, 1280x1920. Host in header and closing panel only, never in body panels 1 to 9. No depiction of God the Father or of any divine Person; divine presence is shown by light only.
 
 ## Governing claim
 
@@ -33,6 +33,6 @@ Sin's root is the self closed in on itself. Made for triune loving communion, th
 - [x] No images of divine Persons
 - [x] All text proofread word by word against this script (see QA-LOG.md addendum 13; two observations recorded there for JD's disposition)
 - [x] Companion narrative drafted (NARRATIVE.md in this volume folder)
-- [ ] JD disposition documented
+- [x] JD disposition documented (all items approved, Systematics Illustrated chat, 2026-12-02)
 
 Human-Curated, AI-Enabled (HCAE)

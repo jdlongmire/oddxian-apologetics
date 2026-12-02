@@ -1,6 +1,6 @@
 # BWM-IS-09 Companion Narrative: Closed Self-Interest: The Root of Sin
 
-**Companion to:** BWM-IS-09 graphic, revision 1. **Status:** Graphic-draft, awaiting JD review (drafted 2026-12-01, weekly volume run). **Site:** https://oddxian.com **Byline:** James (JD) Longmire / oddXian Apologetics Ministry. **Rule:** Quotations are exact ESV excerpts; paraphrases are never enclosed in quotation marks.
+**Companion to:** BWM-IS-09 graphic, revision 1. **Status:** JD-approved and published 2026-12-02 (drafted 2026-12-01, weekly volume run). **Site:** https://jdlongmire.github.io/oddxian-apologetics/illustrated-systematics/bwm-is-09.html **Byline:** James (JD) Longmire / oddXian Apologetics Ministry. **Rule:** Quotations are exact ESV excerpts; paraphrases are never enclosed in quotation marks.
 
 ## Abstract and governing proposition
 
@@ -48,16 +48,16 @@ Objections and limits. First, the equivocation objection: if interest is stretch
 
 | ID | Claim | Classification | Primary support | Confidence | Review status |
 |---|---|---|---|---|---|
-| 09-1 | Sin's root is the self closed in on itself, taking itself as governing center | Synthesis (adopted formulation, T-IV.1) | Treatise Part IV sec. 3; Jeremiah 17:9; axiom IV.1 | MEDIUM-HIGH | Awaiting JD review |
-| 09-2 | The grasping mode: the self asserts and acquires for itself | Direct teaching for the case; mode map is synthesis | 1 Samuel 15:19; Part IV sec. 3 | HIGH for the case; synthesis MEDIUM-HIGH | Awaiting JD review |
-| 09-3 | The inert mode: omission is closure resting undisturbed, love not going out | Direct teaching for the texts; absorption is synthesis (Q2) | Matthew 25:45; Luke 10:30-32; Part IV sec. 5 | MEDIUM | Awaiting JD review |
-| 09-4 | The defensive mode: preservation absolutized, fear governing over faithfulness | Direct teaching for the cases; absolutization criterion is necessary inference (Q3) | Proverbs 29:25; Matthew 26:69-75; Part IV sec. 6 | HIGH | Awaiting JD review |
-| 09-5 | The arbitral mode: the self's judgment set in place of God's word, subtly in religion | Direct teaching | 1 Samuel 15:22; Judges 17:6; 21:25; Part IV sec. 7 | HIGH for the textual facts | Awaiting JD review |
-| 09-6 | Guilt stands for sins committed in ignorance, without a known motive | Direct teaching (Q1) | Leviticus 5:17; Leviticus 4-5; Numbers 15 | HIGH | Awaiting JD review |
-| 09-7 | Well-meant acts can stand against God's word; where Scripture withholds a motive, none is asserted | Direct teaching for Peter; motive-opacity rule is synthesis (Q4) | Matthew 16:23; 2 Samuel 6:6-7; Part IV sec. 7 | MEDIUM | Awaiting JD review |
-| 09-8 | The closed self characteristically does not perceive its own curvature | Direct teaching for the text; Luther framing is synthesis | Psalm 19:12; Jeremiah 17:9; Part IV sec. 4 | HIGH as a report of Luther; text HIGH | Awaiting JD review |
-| 09-9 | The claim is universal at root and orientation, non-committal at individual motive | Synthesis (level distinction, Q1 to Q4 summary) | Romans 14:23; Part IV secs. 3 and 8 | MEDIUM-HIGH | Awaiting JD review |
-| 09-10 | Panel 10 checklist summarizes 09-1 to 09-9 without new claims, closing on God searching the heart | Synthesis (summary) | Panels 1-9; Jeremiah 17:10 | HIGH | Awaiting JD review |
+| 09-1 | Sin's root is the self closed in on itself, taking itself as governing center | Synthesis (adopted formulation, T-IV.1) | Treatise Part IV sec. 3; Jeremiah 17:9; axiom IV.1 | MEDIUM-HIGH | JD approved 2026-12-02 |
+| 09-2 | The grasping mode: the self asserts and acquires for itself | Direct teaching for the case; mode map is synthesis | 1 Samuel 15:19; Part IV sec. 3 | HIGH for the case; synthesis MEDIUM-HIGH | JD approved 2026-12-02 |
+| 09-3 | The inert mode: omission is closure resting undisturbed, love not going out | Direct teaching for the texts; absorption is synthesis (Q2) | Matthew 25:45; Luke 10:30-32; Part IV sec. 5 | MEDIUM | JD approved 2026-12-02 |
+| 09-4 | The defensive mode: preservation absolutized, fear governing over faithfulness | Direct teaching for the cases; absolutization criterion is necessary inference (Q3) | Proverbs 29:25; Matthew 26:69-75; Part IV sec. 6 | HIGH | JD approved 2026-12-02 |
+| 09-5 | The arbitral mode: the self's judgment set in place of God's word, subtly in religion | Direct teaching | 1 Samuel 15:22; Judges 17:6; 21:25; Part IV sec. 7 | HIGH for the textual facts | JD approved 2026-12-02 |
+| 09-6 | Guilt stands for sins committed in ignorance, without a known motive | Direct teaching (Q1) | Leviticus 5:17; Leviticus 4-5; Numbers 15 | HIGH | JD approved 2026-12-02 |
+| 09-7 | Well-meant acts can stand against God's word; where Scripture withholds a motive, none is asserted | Direct teaching for Peter; motive-opacity rule is synthesis (Q4) | Matthew 16:23; 2 Samuel 6:6-7; Part IV sec. 7 | MEDIUM | JD approved 2026-12-02 |
+| 09-8 | The closed self characteristically does not perceive its own curvature | Direct teaching for the text; Luther framing is synthesis | Psalm 19:12; Jeremiah 17:9; Part IV sec. 4 | HIGH as a report of Luther; text HIGH | JD approved 2026-12-02 |
+| 09-9 | The claim is universal at root and orientation, non-committal at individual motive | Synthesis (level distinction, Q1 to Q4 summary) | Romans 14:23; Part IV secs. 3 and 8 | MEDIUM-HIGH | JD approved 2026-12-02 |
+| 09-10 | Panel 10 checklist summarizes 09-1 to 09-9 without new claims, closing on God searching the heart | Synthesis (summary) | Panels 1-9; Jeremiah 17:10 | HIGH | JD approved 2026-12-02 |
 
 ## Panel-to-narrative map
 
@@ -76,6 +76,6 @@ Objections and limits. First, the equivocation objection: if interest is stretch
 
 ## Editorial record and disposition
 
-Drafted 2026-12-01 in the weekly volume run. Doctrine and publication approval are JD's alone; neither has been given for this volume. The volume drafts only in the qualified form JD adopted on 2026-11-01: universal at the level of root and orientation, non-committal at the level of individual motive, with the unqualified form barred. The confessional caveat on WCF ch. 6 is carried in full: the boundary check stands open in the treatise register and has not been performed for this volume. Asset SHA-256 and plate dimensions are recorded in the asset manifest and QA-LOG.md when the plate is ingested on the draft PR.
+Drafted 2026-12-01 in the weekly volume run. Doctrine and publication approval are JD's alone; both were given by JD on 2026-12-02 in the Systematics Illustrated chat ("All to this point approved"), and the volume was published the same day (PR #36; QA-LOG addendum 14). The two QA observations recorded in addendum 13 stand as recorded and were approved with the volume. The volume drafts only in the qualified form JD adopted on 2026-11-01: universal at the level of root and orientation, non-committal at the level of individual motive, with the unqualified form barred. The confessional caveat on WCF ch. 6 is carried in full: the boundary check stands open in the treatise register and has not been performed for this volume. Asset SHA-256 and plate dimensions are recorded in the asset manifest and QA-LOG.md when the plate is ingested on the draft PR.
 
 Human-Curated, AI-Enabled (HCAE)
