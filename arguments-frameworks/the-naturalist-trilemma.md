@@ -12,6 +12,8 @@ source: substack
 Northrop Grumman Fellow (unaffiliated research)
 ORCID: 0009-0009-1383-7698
 
+Cross-reference: the NAAN component of this file is a validated input to the Comparative Worldview Evaluation Framework (`arguments-frameworks/comparative-worldview-evaluation/README.md`), ratified 2026-12-14.
+
 ## Abstract
 
 Metaphysical naturalism faces a trilemma concerning the preconditions of rational thought. The naturalist who wishes to reason must account for three things: the necessary truths that valid inference presupposes, the entry of logical grounds into the causal order as reasons for belief, and the reliability of cognitive faculties shaped by natural selection. Each challenge generates a distinct argument: the Necessity Argument Against Naturalism (NAAN), the Argument from Reason (AFR), and the Evolutionary Argument Against Naturalism (EAAN). These are not independent objections but a cumulative, ordered challenge. Mind-first metaphysics resolves the trilemma by grounding necessity, rationality, and reliability in a single explanatory principle.
