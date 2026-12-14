@@ -68,7 +68,13 @@ Can this worldview coherently, adequately and non-arbitrarily account for realit
 Organizing domains: being, knowing, ought and purpose.
 
 ## Corpus integration
-Potential contributions: Necessity Argument Against Naturalism (necessity and epistemic grounding); Triadic Reality Theory (logic, information and action); Argument from Intention (teleology and determination); Biblical Worldmodel (revelatory, historical and empirical integration); biblical anthropology and triune loving communion (identity, dignity and moral grounding). These are candidate inputs, not privileged conclusions or verified cross-references. Validate against current canonical artifacts before integration.
+Validated cross-references (corpus alignment inventory validated 2026-12-02, ratified 2026-12-14). These are candidate inputs, not privileged conclusions:
+
+- Necessity Argument Against Naturalism (necessity and epistemic grounding): canonical home is `arguments-frameworks/the-naturalist-trilemma.md`, where NAAN is one of three sub-arguments of the Naturalist Trilemma. No standalone NAAN artifact exists.
+- Triadic Reality Theory (logic, information and action): cited as jdlongmire/triadic-reality-theory-v2, candidate canonical, unpromoted. This citation does not promote it.
+- Argument from Intention (teleology and determination): mapped into `arguments-frameworks/Personal-Rational-Grounding/WORK-PACKAGE.md`. No standalone artifact.
+- Biblical Worldmodel (revelatory, historical and empirical integration): canonical programme at jdlongmire/biblical-worldmodel; applied component in this repository at `biblical-worldmodel/illustrated-systematics/`.
+- Biblical anthropology and triune loving communion (identity, dignity and moral grounding): `arguments-frameworks/triune-loving-communion/` with `work-packages/WP-TRIUNE-LOVING-COMMUNION.md`.
 
 ## Limitations
 Criteria, hierarchy and taxonomy require philosophical defense, operational definitions, adversarial review and pilot evaluation. No comparative conclusions, literature audit or independent validation are claimed.
