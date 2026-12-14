@@ -2,6 +2,8 @@
 
 Status: Preliminary review, 2026-10-31.
 
+Cross-reference: the Comparative Worldview Evaluation Framework (`arguments-frameworks/comparative-worldview-evaluation/README.md`) draws on this framework for anthropology, dignity, and moral grounding; mapping ratified 2026-12-14.
+
 ## Existing sources inspected
 
 - `arguments-frameworks/slavery-argument/biblical_slavery_final_integrated.md`: develops Leviticus 19:18 and 19:34 as moral criteria for interpreting slavery legislation; explicitly acknowledges Leviticus 25:44-46 as a difficult text. Its Noahic covenant argument claims a binary necessity of divine governance, which requires independent logical defense.

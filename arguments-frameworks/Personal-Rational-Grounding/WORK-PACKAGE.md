@@ -5,6 +5,8 @@ Owner: James (JD) Longmire
 Status: Captured for development and adversarial validation; not a certified metaphysical proof.
 Provenance: Owner-led dialogue of 2026-11-28 on worldview grounding, truth, intentionality, and triadic actualization.
 
+Cross-reference: this work package is the canonical home of the Argument from Intention as mapped by the Comparative Worldview Evaluation Framework (`arguments-frameworks/comparative-worldview-evaluation/README.md`), ratified 2026-12-14. No standalone Argument from Intention artifact exists.
+
 ## Objective and thesis
 
 Develop a rigorous argument that a non-contingent personal rational source is necessary for an ultimately sufficient, non-arbitrary explanation of contingent, informationally coherent actuality. The owner maintains that impersonal alternatives either presuppose the conditions requiring explanation, eliminate contingency, or terminate in arbitrary determination, contrary to the epistemic endeavor.
