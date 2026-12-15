@@ -37,7 +37,7 @@ Capture the agreed Integrated Tripartite Anthropology (ITA) working record as a 
 - **G0, conceptual agreement:** reached. The agreed working record is the agreement.
 - **G1, capture:** this package. The baseline document is the capture.
 - **G2, independent verification:** pending. Independent verification of completeness, fidelity, traceability, configuration, and remote content, arranged by Thinx-Muse distinct from the capture self-check. An adversarial theological review (Claude lane) may be assigned through the AI Bridge if authorized.
-- **G3, working baseline acceptance:** the immediate stop-and-hold point. Acceptance is JD's decision and has not been given.
+- **G3, working baseline acceptance:** JD's decision, given 2026-11-27: JD accepted the working baseline on 2026-11-27 (ai-bridge filing inbox/thinx-claude/2026-11-27-thinx-muse-ita-g3-acceptance.md).
 - **G4, theological validation:** not begun. Executed later through validation work packages ITA-01 through ITA-07, recorded in the baseline. G4 does not block the next component.
 - **G5, mature position acceptance:** not begun. Follows G4 findings; JD's final programme acceptance is subject to Scripture.
 
