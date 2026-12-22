@@ -17,6 +17,10 @@ This repository contains research, arguments, and development materials for rigo
 
 The goal is to provide intellectually sound, biblically-grounded responses that challenge popular consensus where it conflicts with Christian doctrine—examining the intersections between biblical interpretation and worldly perspectives with philosophical precision.
 
+## Theological studies
+
+- [Capacity for Accountability](arguments-frameworks/capacity-for-accountability/capacity-for-accountability.md) · Working paper on reason, evidence, communion and the Reformed case for the salvation of those who die without ever attaining moral discernment.
+
 ## Work Summary
 
 ### ✅ Completed: Session 014 - Young Adult's Christian Defense Guide (2025-12-14/15)
