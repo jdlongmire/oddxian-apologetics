@@ -4,7 +4,7 @@
 
 **James D. (JD) Longmire** · [ORCID 0009-0009-1383-7698](https://orcid.org/0009-0009-1383-7698)
 
-Independent research · 22 December 2026 · Working paper 1.3 · Human-Curated, AI-Enabled (HCAE)
+Independent research · 22 December 2026 · Working paper 1.4 · Human-Curated, AI-Enabled (HCAE)
 
 ### Abstract
 
@@ -215,13 +215,75 @@ The extension across a lifetime requires a second judgment. Consider two people 
 
 The analogy has limits. If the ground of assurance is exclusively the covenant standing of particular children, shared incapacity cannot extend that assurance to everyone. If childhood itself is the decisive feature of the kingdom saying, the argument for adults weakens. And if Christ's welcome reveals only temporal kindness, neither universal inference follows. These are genuine points of disagreement. They locate the weight of the thesis in the interpretation of Christ's welcome rather than in a supposed right to salvation.
 
-### 7.4 Does this make incapacity a condition of election?
+## 8. Objections and responses
 
-Romans 9:10–16 rules out grounding God's choice in the twins' conduct before birth. Their history also cautions against deducing identical election from identical developmental status. Both lived to adulthood. The passage does not describe two people who died without discernment, yet it rules out any suggestion that a temporary absence of personal acts compels God to choose someone.
+A reader can affirm that Christ welcomes children, that the Spirit can regenerate an infant and that God judges justly, yet still ask why anyone should believe He saves *every* person who dies without moral discernment. The objections below test the argument at the points where those convictions might come apart.
 
-There is a difference between identifying whom God has freely purposed to save and identifying what moved Him to choose them. The proposal concerns the first. Its coherence with unconditional election depends on refusing to treat foreseen incapacity as the cause of election. If the argument required that justice obligate God to regenerate these persons, it would defeat its own Reformed premises.
+### 8.1 Does inherited guilt already settle the question?
 
-## 8. Pastoral consequences and conclusion
+**Objection.** Death reigned even over those whose sin differed from Adam's (Rom. 5:14). One trespass brought condemnation (v. 18). If Adam represented the infant, why should the absence of a subsequent personal offense change the verdict?
+
+**Response.** On the premises of this paper, it cannot change the verdict. Only Christ's obedience can do that (Rom. 5:18–19). The objection succeeds against any argument that starts with a child's inability to rebel and concludes that God owes the child acquittal. It leaves open whom Christ represents. That is why the positive case in §7.3 depends so heavily on what the Son reveals about the Father's mercy.
+
+The distinction cuts both ways. Paul describes judgment according to what each person has done (2 Cor. 5:10). That gives us reason to take personal agency seriously. It does not establish that inherited guilt becomes effective only after a first conscious transgression. The 1689 treats our need for deliverance as present from conception (6.3).
+
+### 8.2 Does the proposal make incapacity a condition of election?
+
+**Objection.** If the proposed class can be identified by a fact about the creature, has that fact become a condition of election? Jacob and Esau were alike in having done neither good nor evil when God distinguished between them (Rom. 9:10–16).
+
+**Response.** The twins expose a flaw in any appeal to their common developmental state as sufficient reason for identical divine treatment. The absence of personal works gave neither a claim upon God. Both lived to adulthood, so the passage leaves open the particular question of those who die without ever acquiring discernment.
+
+The decisive distinction is between whom God freely purposes to save and what moves Him to choose. The proposal concerns the first question. The 1689 locates the cause of election wholly in God's free grace and love (3.5). If foreseen incapacity moved God to elect, the objection would stand. Conversely, a decree that freely encompasses every member of a described group remains unconditional. Establishing that coherence still leaves the burden of showing that God has chosen to do so.
+
+### 8.3 Can anyone be saved without believing in Christ?
+
+**Objection.** John 3:18 describes the unbeliever as already condemned. Paul connects faith with hearing the word of Christ (Rom. 10:14–17). Even if the Spirit can regenerate an infant, how does that answer the question of faith?
+
+**Response.** The word *ordinarily* in 1689, 14.1 qualifies the means by which the Spirit produces faith. It gives no permission to dispense with Christ as the object of faith. Paragraph 14.2 describes receiving and resting upon Christ. Paragraph 10.3 affirms the salvation of elect persons beyond the reach of the outward call. Holding those claims together requires room for the Spirit to work beyond our ability to observe or elicit a profession.
+
+John 3:19–21 describes people who love darkness and avoid the light because of their deeds. An infant's silence tells us nothing about such a preference. Neither does silence establish saving trust. Scripture gives us no account here of how an infant experiences reliance upon Christ. That question remains open. The confession gives stronger grounds for affirming the Spirit's efficacy than for specifying the child's experience.
+
+### 8.4 Does Jesus promise the kingdom to children or commend childlike disciples?
+
+**Objection.** An adult can receive the kingdom like a child. An adult cannot become an infant again. The point of Luke 18:17 could therefore be entirely about the manner of receiving the kingdom. Matthew 18:6 further identifies the little ones as believers.
+
+**Response.** What reason does Jesus give the disciples in Luke 18:16 for allowing the children to come? He appeals to the kingdom before He directs the adults to learn from a child. An interpretation must account for both the immediate invitation and the ensuing lesson. The children have a place in the first even as they illustrate the second. Matthew's qualification deserves equal weight. The warning against harming believing little ones cannot independently establish the election of every infant.
+
+The strongest remaining objection concerns the distance between a welcome extended to living children and a claim about the final destiny of children who die. The kingdom saying gives the welcome its theological weight. It supplies no explicit description of that transition. Here the argument rests on how faithfully Christ's conduct discloses the Father's enduring disposition toward those He receives.
+
+### 8.5 What about children of unbelieving parents?
+
+**Objection.** Paul calls the children of a mixed marriage holy (1 Cor. 7:14). Dort I.17 grounds assurance in God's covenant with believers and their children. What warrants extending that assurance beyond the group named?
+
+**Response.** Paul also describes the unbelieving spouse as made holy in relation to the believing spouse. The spouse remains expressly identified as an unbeliever. The household language therefore requires care before it is treated as a verdict on eternal election. Dort gives believing parents a particular ground of comfort. A promise addressed to them would not, by itself, establish the same promise for every family.
+
+The wider argument rests on a different observation. When Jesus explains why the disciples should let the children come, He appeals to the kingdom without making the parents' profession part of His stated reason (Mark 10:13–16). That gives some warrant for extending hope beyond the families addressed at Dort. Silence about the parents' faith alone could never establish universal scope.
+
+### 8.6 Does this simply replace an unknown age with an unknowable threshold?
+
+**Objection.** A child may understand a command long before an adult recognizes that understanding. Someone unable to speak may have a rich life of faith. A theory that lets observers assign people to this class risks serious injustice.
+
+**Response.** The objection identifies a limit on the use of the thesis. A claim about everyone who has never possessed a capacity gives us no reliable means of identifying every such person. Consider the difference between a parent asking whether a particular instruction was understood and a pastor attempting to reconstruct every moral encounter in a child's life. The first question may yield to patient inquiry. The second exceeds the evidence available to the pastor.
+
+This also limits the analogy with lifelong disability. Chronological age, a diagnosis, speech and admission to the Lord's Table are all inadequate substitutes for knowledge of a person's inward history. The church owes each person accessible teaching and a hearing. A judgment about readiness for one ordinance cannot carry the weight of a judgment about election (§§3.1, 6.1).
+
+### 8.7 Would a child's first deliberate sin end the hope offered here?
+
+**Objection.** Suppose a child knowingly disobeys for the first time and dies soon afterward. Does the argument imply that acquiring discernment has cost the child salvation?
+
+**Response.** The proposal says that all who die without ever acquiring the relevant capacity are saved. It nowhere says that only they are saved. Even if the act settled the question of discernment, it would establish nothing about whether the child was elect. God's eternal purpose does not change when a child first understands a command (Eph. 1:3–6). The same Christ who welcomed children also received praise from children capable of recognizing Him (Matt. 21:14–16).
+
+This is why parents need never fear teaching their children to know the Lord. The growth that enables a child to recognize wrongdoing can also enable that child to confess it, seek forgiveness and speak of trust in Christ.
+
+### 8.8 Why go further than reverent uncertainty?
+
+**Objection.** Every passage considered here could be true if God saved some members of the proposed class and withheld mercy from others. Why affirm a universal conclusion when the confessions stop short of it?
+
+**Response.** This objection sets the limit of the claim under 1689, 1.6. The passages examined leave that alternative logically open. The reason to favor the wider hope is the way Jesus explains His actions. He invokes the kingdom when welcoming the children, identifies receiving a child with receiving Himself and directs attention to the Father's concern for even one little one. The reasons He gives apply broadly. A narrower reading must allow for a distinction within the class that these encounters give us no way to draw. God's hidden purpose could include such a distinction. The preference for the wider reading rests on the generality of His revealed reasons, with full recognition that He has disclosed only part of His counsel. The argument is strongest for the children actually in view. Extending it across a lifetime depends on the further judgment about shared incapacity in §7.3.
+
+A reader may reasonably find that evidence sufficient for hope while withholding assent to the universal proposition. The paper affirms the wider conclusion as a theological conviction. A church could teach everything established here by good and necessary consequence without requiring its members to affirm that further judgment.
+
+## 9. Pastoral consequences and conclusion
 
 A child who asks why Jesus died deserves an answer the child can understand. A child who praises Him deserves to be heard. The adult who teaches either child must reckon with Christ's warning about using influence in ways that lead a little one into sin. The first pastoral use of this argument is to examine how the church receives the children already among us. Trying to assign each one an age of accountability can distract from that duty.
 
@@ -242,10 +304,11 @@ Biblical references follow the *English Standard Version* (ESV). Scripture quota
 - Crossway (ed.) *The Holy Bible, English Standard Version*. [Covenant knowledge](https://www.esv.org/Deuteronomy+4:32-40/) · [Kadesh](https://www.esv.org/Deuteronomy+1:34-40/) · [David](https://www.esv.org/2+Samuel+12:13-23/) · [The children](https://www.esv.org/Luke+18:15-17/) · [Resurrection evidence](https://www.esv.org/Luke+24:36-49/) · [Testimony and fellowship](https://www.esv.org/1+John+1:1-4/) · [Adam and Christ](https://www.esv.org/Romans+5:12-19/).
 - Gospel passages on childhood (ESV). [The embrace](https://www.esv.org/verses/Mark%2B9%3A36%E2%80%9337/) · [The child beside Jesus](https://www.esv.org/Mt18.1-5%3BLk9.46-48%3BLk22.24-27/) · [The little ones](https://www.esv.org/Matthew%2B18%3A1%E2%80%936%3BMatthew%2B18%3A10%E2%80%9314/) · [Praise in the temple](https://www.esv.org/verses/Matthew%2B21%3A14%E2%80%9316/) · [Jairus’s daughter](https://www.esv.org/verses/Mark%2B5%3A35%E2%80%9336%3BMark%2B5%3A41%E2%80%9343/) · [The blessing of children in the Synoptics](https://www.esv.org/Mt19.13-15%3BMk10.13-16%3BLk18.15-17/).
 - Paul on the Lord's Supper (ESV). [One bread and one body](https://www.esv.org/verses/1%2BCorinthians%2B10%3A16%3B1%2BCorinthians%2B10%3A17/) · [Divisions at the meal](https://www.esv.org/verses/1%2BCorinthians%2B11%3A17%E2%80%9322/) · [Remembrance, examination and discipline](https://www.esv.org/verses/1%20Cor%2011%3A23%E2%80%9334/).
+- Further texts considered in §8 (ESV). [Unbelief and the light](https://www.esv.org/verses/John%2B3%3A14%E2%80%9317%3BJohn%2B3%3A18%E2%80%9321/) · [Household holiness](https://www.esv.org/verses/1%20Corinthians%207%3A14/) · [Death in Adam](https://www.esv.org/verses/Romans%205%3A12-14/) · [Judgment according to deeds](https://www.esv.org/verses/2Cor.%205%3A10/) · [Jacob and Esau](https://www.esv.org/verses/Romans%209%3A10%E2%80%9316/) · [Faith and hearing](https://www.esv.org/verses/Rom.%2010%3A14%2C17/).
 - Synod of Dort (1619) [*Canons of Dort*](https://www.crcna.org/sites/default/files/Canons%20of%20Dort_old.pdf#page=3), first head, art. 17. English text hosted by the Christian Reformed Church in North America.
 - Westminster Assembly (1646) [*Westminster Confession of Faith*](https://opc.org/wcf.html), I.6 and X.3. Text as received by the Orthodox Presbyterian Church.
 - Westminster Assembly (1647) [*Westminster Larger Catechism*](https://opc.org/lc.html), questions 171, 172 and 177. Text as received by the Orthodox Presbyterian Church.
-- Particular Baptists (1689) *Second London Baptist Confession of Faith*. [1.6, Holy Scripture](https://www.the1689confession.com/1689/chapter-1) · [3.3–6, God's decree](https://www.the1689confession.com/chapter-3) · [6.3–4, the fall](https://www.the1689confession.com/chapter-6) · [9.3, free will](https://www.the1689confession.com/chapter-9) · [10.3, effectual calling](https://www.the1689confession.com/chapter-10) · [30.1, 30.7–8, the Lord's Supper](https://www.the1689confession.com/1689/chapter-30).
+- Particular Baptists (1689) *Second London Baptist Confession of Faith*. [1.6, Holy Scripture](https://www.the1689confession.com/1689/chapter-1) · [3.3–6, God's decree](https://www.the1689confession.com/chapter-3) · [6.3–4, the fall](https://www.the1689confession.com/chapter-6) · [9.3, free will](https://www.the1689confession.com/chapter-9) · [10.3, effectual calling](https://www.the1689confession.com/chapter-10) · [14.1–2, saving faith](https://www.the1689confession.com/chapter-14) · [30.1, 30.7–8, the Lord's Supper](https://www.the1689confession.com/1689/chapter-30).
 - Cumberland Presbyterian Church (1814) [*Confession of Faith*](https://www.cumberland.org/hfcpc/1814.htm), III and X.3. Historical Foundation transcription.
 - Hodge, C. (1871) [*Systematic Theology*](https://www.ccel.org/ccel/h/hodge/theology1/cache/theology1.pdf#page=48), vol. I. §3.A, “What the Scriptures teach as to the Salvation of Men. Salvation of Infants.” See the paragraph beginning “All who die in infancy are saved.” CCEL digital edition, PDF pp. 48–49.
 
