@@ -4,11 +4,11 @@
 
 **James D. (JD) Longmire** · [ORCID 0009-0009-1383-7698](https://orcid.org/0009-0009-1383-7698)
 
-Independent research · 22 December 2026 · Working paper 1.2 · Human-Curated, AI-Enabled (HCAE)
+Independent research · 22 December 2026 · Working paper 1.3 · Human-Curated, AI-Enabled (HCAE)
 
 ### Abstract
 
-John invites his readers into fellowship with the Father and the Son by telling them what the witnesses heard, saw and touched. The Gospels show children sharing in that encounter in different ways. Some are carried to Jesus. Others acclaim Him in the temple. What does His welcome disclose about the place of understanding in communion with God? This paper argues that God ordinarily draws people into conscious communion through intelligible revelation, credible testimony and Spirit-enabled trust. Scripture also distinguishes personal rebellion from an absence of the faculties required for that act. The Second London Baptist Confession of Faith (1689) supplies the doctrinal framework. Its account of scriptural sufficiency raises a precise question. How much of the case for the salvation of those who die without moral discernment is necessarily contained in Scripture? Christ's welcome of children, including infants, read alongside God's attention to moral discernment and the Spirit's freedom in applying redemption, gives reason to believe that God elects and saves in Christ all who die without ever acquiring the capacity for personally accountable resistance to divine revelation. The universal extent of this mercy is the paper's most contestable claim.
+John invites his readers into fellowship with the Father and the Son by telling them what the witnesses heard, saw and touched. The Gospels show children sharing in that encounter in different ways. Some are carried to Jesus. Others acclaim Him in the temple. What does His welcome disclose about the place of understanding in communion with God? This paper argues that God ordinarily draws people into conscious communion through intelligible revelation, credible testimony and Spirit-enabled trust. Scripture also distinguishes personal rebellion from an absence of the faculties required for that act. Paul's call to self-examination at the Lord's Supper illustrates why a capacity required for a particular act of worship cannot simply be made a condition of receiving saving grace. The Second London Baptist Confession of Faith (1689) supplies the doctrinal framework. Its account of scriptural sufficiency raises a precise question. How much of the case for the salvation of those who die without moral discernment is necessarily contained in Scripture? Christ's welcome of children, including infants, read alongside God's attention to moral discernment and the Spirit's freedom in applying redemption, gives reason to believe that God elects and saves in Christ all who die without ever acquiring the capacity for personally accountable resistance to divine revelation. The universal extent of this mercy is the paper's most contestable claim.
 
 **Keywords** · theological anthropology, childhood, infant salvation, intellectual disability, effectual calling, original sin, Christian epistemology
 
@@ -71,6 +71,18 @@ Call the absence of the relevant faculties **constitutional inability**. Call th
 
 The class defended here is deliberately narrow. It includes those who die before birth, in infancy, later in childhood or as adults without ever acquiring even the elementary capacity for personally culpable resistance to God as revealed to them. Childhood alone cannot tell us who belongs to this class. It excludes mere lack of access to Christian preaching. It also leaves a different question open concerning people who once possessed discernment and later lost it. God alone knows every person's inward history.
 
+### 3.1 Self-examination at the Lord's Table
+
+At Corinth one person went hungry while another became drunk. Those who went ahead with their own meals humiliated members of the church who had nothing (1 Cor. 11:17–22). Paul had already taught that the cup and bread signify participation in Christ's blood and body and that those sharing the one bread form one body (1 Cor. 10:16–17). Now he asks the Corinthians to consider what their conduct says about the Lord whose death they proclaim together.
+
+> “Let a person examine himself, then, and so eat of the bread and drink of the cup.” (1 Cor. 11:28, ESV)
+
+The instruction ends with eating and drinking. Paul wants the Corinthians to return to the meal with a truthful judgment of their conduct. The communicant must remember what Christ gave, understand what the meal proclaims, consider his own conduct in that light and act on what he finds (1 Cor. 11:23–31). Someone who could recount the institution of the Supper accurately might still need to ask, *Whom have I left hungry?*
+
+Interpreters must decide how the body to be discerned in verse 29 relates to Christ's body given for His people (vv. 24, 27) and to the congregation sharing one bread (10:17). The present argument can stand on either reading. Paul himself connects the two concerns when he concludes that they should wait for one another (11:33–34). The failure he confronts is visible in how they eat together.
+
+Consider a child who knows she wronged her brother by taking his food and who seeks his forgiveness. She may already be accountable for that act while still learning what it means to proclaim the Lord's death in bread and wine. The ability to recognize one wrong, the ability to examine oneself as a communicant and the ability to explain that examination to someone else are distinct. Paul supplies no birthday on which all three arrive together.
+
 ## 4. What God distinguishes in judgment
 
 At Kadesh, Israel refused to enter the land. God reversed the parents' prediction that their children would become prey. Those described as lacking knowledge of good and evil would enter the land their parents had refused (Deut. 1:26–40). The word *today* in verse 39 matters. The description concerns the children's condition at the time of rebellion. Isaiah 7:15–16 likewise treats the ability to refuse evil and choose good as a developmental marker.
@@ -81,7 +93,9 @@ Jesus' parable of the servants supplies an important constraint. The uninformed 
 
 Romans 1:18–25 describes suppression, recognition, refusal to honor God and exchange of His glory for images. These acts have intelligible objects. Attributing that particular exchange to an infant requires an account of what the infant recognized and exchanged. Paul's wider indictment of humanity remains in force (Rom. 3:9–23). Romans 5:12–19 explains why even a person to whom we cannot attribute that exchange still needs redemption through the obedience of another.
 
-**The distinction limits what we may charge to someone's personal agency. It gives no one a claim on grace.**
+The Corinthians also teach us to ask what kind of judgment is in view. Paul connects abuses of the Supper with weakness, illness and even death among them (1 Cor. 11:30). Then he identifies the purpose of the Lord's discipline as sparing His people from condemnation with the world (vv. 31–32). Even so grave a temporal judgment as death cannot, by itself, establish the eternal destiny of the person who dies.
+
+**Discernment bears on what we may charge to someone's personal agency. Its absence gives no one a claim on grace.**
 
 ## 5. From the freedom of the Spirit to the disposition of Christ
 
@@ -127,7 +141,7 @@ A further question remains. How far does that welcome disclose the scope of elec
 
 After his infant son's death, David worships and eats. Asked why he has stopped fasting, he explains that the child's return is beyond his power and adds, “I shall go to him, but he will not return to me” (2 Sam. 12:23, ESV). The personal language permits a reading of anticipated reunion. Jacob speaks similarly of going to his son in Sheol while mourning Joseph's supposed death (Gen. 37:35). David's explanation directly accounts for the end of his petition. His worship alone cannot settle what he expected to experience after death.
 
-David's words are consistent with hope of reunion. If the more modest reading of shared mortality is correct, the central case survives intact. The narrative describes the child's death within the judgment on David and gives no verdict of eternal condemnation upon the child (2 Sam. 12:13–23).
+David's words are consistent with hope of reunion. If the more modest reading of shared mortality is correct, the central case survives intact. The narrative describes the child's death within the judgment on David and gives no verdict of eternal condemnation upon the child (2 Sam. 12:13–23). The comparison with Corinth concerns the limits of what we can infer from a death. Paul identifies the purpose of the Corinthians' discipline (1 Cor. 11:32). Nathan addresses David about David's sin. We have no warrant for assigning the father's offense to his son.
 
 ## 6. The Baptist confession and its Reformed conversation partners
 
@@ -136,6 +150,16 @@ The two confessions place the same question before the reader from complementary
 The 1689 brings the discussion back to the conversation with Nicodemus. The references attached to 10.3 in the edition cited below point to John 3:3, 5–6 for the necessity of the new birth and John 3:8 for the freedom of the Spirit. Both truths apply to the infant in Christ's arms. The child needs the new birth as surely as the teacher of Israel does. The Spirit who gives that life can reach the child before the child can understand a teacher.
 
 Paragraph 10.3 then places elect infants dying in infancy alongside all elect persons incapable of receiving the outward call through the ministry of the Word. That second clause is especially important for a Baptist account of lifelong incapacity. It gives a confessional reason to ask about capacity across ages. Its subject is the reception of the outward call. Section 3 asks a related but distinct question about the capacity to resist a known moral demand. Equating those capacities would make the proposed class too broad.
+
+### 6.1 Communion with Christ and participation in the Supper
+
+The 1689 describes the Supper as a “bond and pledge” of believers' communion with Christ and with one another (30.1). The ordinance nourishes a faith already present. Paragraph 30.7 explains that believers receive Christ spiritually by faith as they take the bread and wine. Paragraph 30.8 warns against admitting the ignorant and ungodly and treats unworthy reception as a serious offense. It gives no warrant for identifying a person as ungodly on the evidence of a developmental limitation.
+
+Read alongside 10.3, these paragraphs answer two different questions. How does Christ give life to an elect person who cannot receive the outward call? Through the sovereign work of His Spirit. How does a believer receive nourishment at the Table? By faith in the crucified Christ, in an ordinance that calls for remembrance and discernment. **The capacity to examine oneself before commemorating redemption cannot be made a universal prerequisite for Christ to redeem.**
+
+The Westminster Larger Catechism makes the point about preparation especially clear. Question 171 includes the examination of faith, repentance and love toward others. Question 172 allows that a believer troubled by doubts may genuinely belong to Christ and need the help the Supper affords. Question 177 describes communicants as those “of years and ability to examine themselves”. The Baptist account can draw on this distinction between ability and assurance while retaining its own doctrine of baptism. A hesitant answer may express the very grief over sin that self-examination brings to light.
+
+### 6.2 The scope of election in the historical sources
 
 | Primary text | What the source affirms | Question remaining |
 | --- | --- | --- |
@@ -163,7 +187,9 @@ The case can now be stated in three stages.
 
 Begin with the child Jesus places beside Him. Whoever receives this child in His name receives Christ. Whoever receives Christ receives the One who sent Him (Luke 9:47–48). It follows that **whoever receives this child in Christ's name receives the Father**. The conclusion concerns the disciple's communion with God. Changing its subject to the child's eternal destiny would change the argument.
 
-A second consequence concerns election. Scripture locates saving grace in God's choice in Christ and traces His saving purpose through calling and justification to glory (Eph. 1:3–10, Rom. 8:29–30). The 1689 states the exclusivity of that saving work in 3.6. **If Christ saves a child who dies without discernment, that child is elect.** The same follows for an adult with lifelong incapacity. There is no separate salvation grounded in innocence. The disputed word is *every*. What warrants applying the premise that Christ saves to every person in view?
+The Supper gives a second test. A person who cannot yet examine himself cannot yet perform the act Paul commands in 1 Corinthians 11:28. To infer that he therefore cannot belong to Christ would require a further premise that everyone Christ saves must already be able to perform that act. The provision for elect infants in 1689, 10.3 rules out that premise. The reverse inference fails as well. Inability to examine oneself does not establish election.
+
+A third consequence concerns election. Scripture locates saving grace in God's choice in Christ and traces His saving purpose through calling and justification to glory (Eph. 1:3–10, Rom. 8:29–30). The 1689 states the exclusivity of that saving work in 3.6. **If Christ saves a child who dies without discernment, that child is elect.** The same follows for an adult with lifelong incapacity. There is no separate salvation grounded in innocence. The disputed word is *every*. What warrants applying the premise that Christ saves to every person in view?
 
 ### 7.2 Does condemnation require personal repudiation?
 
@@ -199,6 +225,8 @@ There is a difference between identifying whom God has freely purposed to save a
 
 A child who asks why Jesus died deserves an answer the child can understand. A child who praises Him deserves to be heard. The adult who teaches either child must reckon with Christ's warning about using influence in ways that lead a little one into sin. The first pastoral use of this argument is to examine how the church receives the children already among us. Trying to assign each one an age of accountability can distract from that duty.
 
+At the Table, a child may recite the words of institution from memory while an adult struggles to describe why he needs forgiveness. A pastor can ask each what Jesus gave for His people and whether anyone in the congregation has been wronged or overlooked. Paul directs the communicant to examine himself. The church can help him do that without treating verbal fluency as a measure of faith.
+
 When a person cannot speak, the first question for the church is whether it has learned how that person communicates. A person may recognize love, trust a familiar voice, worship, repent or believe without being able to answer an examiner. A diagnosis cannot identify the boundaries of another person's knowledge of God. Paul calls the members who seem weaker indispensable (1 Cor. 12:21–26). A congregation should make its teaching accessible, welcome participation and look for what it can receive from the person in its midst.
 
 Parents grieving a child deserve to know what Christ has promised, what His words necessarily entail and why His conduct gives further grounds for hope. They may hear exactly what Christ said when the disciples would have turned children away. They may also hear why Christians have understood His words as grounds for expecting reunion. No parent should have to reconstruct a child's final level of comprehension to find comfort in the character of Christ.
@@ -213,10 +241,12 @@ Biblical references follow the *English Standard Version* (ESV). Scripture quota
 
 - Crossway (ed.) *The Holy Bible, English Standard Version*. [Covenant knowledge](https://www.esv.org/Deuteronomy+4:32-40/) · [Kadesh](https://www.esv.org/Deuteronomy+1:34-40/) · [David](https://www.esv.org/2+Samuel+12:13-23/) · [The children](https://www.esv.org/Luke+18:15-17/) · [Resurrection evidence](https://www.esv.org/Luke+24:36-49/) · [Testimony and fellowship](https://www.esv.org/1+John+1:1-4/) · [Adam and Christ](https://www.esv.org/Romans+5:12-19/).
 - Gospel passages on childhood (ESV). [The embrace](https://www.esv.org/verses/Mark%2B9%3A36%E2%80%9337/) · [The child beside Jesus](https://www.esv.org/Mt18.1-5%3BLk9.46-48%3BLk22.24-27/) · [The little ones](https://www.esv.org/Matthew%2B18%3A1%E2%80%936%3BMatthew%2B18%3A10%E2%80%9314/) · [Praise in the temple](https://www.esv.org/verses/Matthew%2B21%3A14%E2%80%9316/) · [Jairus’s daughter](https://www.esv.org/verses/Mark%2B5%3A35%E2%80%9336%3BMark%2B5%3A41%E2%80%9343/) · [The blessing of children in the Synoptics](https://www.esv.org/Mt19.13-15%3BMk10.13-16%3BLk18.15-17/).
+- Paul on the Lord's Supper (ESV). [One bread and one body](https://www.esv.org/verses/1%2BCorinthians%2B10%3A16%3B1%2BCorinthians%2B10%3A17/) · [Divisions at the meal](https://www.esv.org/verses/1%2BCorinthians%2B11%3A17%E2%80%9322/) · [Remembrance, examination and discipline](https://www.esv.org/verses/1%20Cor%2011%3A23%E2%80%9334/).
 - Synod of Dort (1619) [*Canons of Dort*](https://www.crcna.org/sites/default/files/Canons%20of%20Dort_old.pdf#page=3), first head, art. 17. English text hosted by the Christian Reformed Church in North America.
 - Westminster Assembly (1646) [*Westminster Confession of Faith*](https://opc.org/wcf.html), I.6 and X.3. Text as received by the Orthodox Presbyterian Church.
-- Particular Baptists (1689) *Second London Baptist Confession of Faith*. [1.6, Holy Scripture](https://www.the1689confession.com/1689/chapter-1) · [3.3–6, God's decree](https://www.the1689confession.com/chapter-3) · [6.3–4, the fall](https://www.the1689confession.com/chapter-6) · [9.3, free will](https://www.the1689confession.com/chapter-9) · [10.3, effectual calling](https://www.the1689confession.com/chapter-10).
+- Westminster Assembly (1647) [*Westminster Larger Catechism*](https://opc.org/lc.html), questions 171, 172 and 177. Text as received by the Orthodox Presbyterian Church.
+- Particular Baptists (1689) *Second London Baptist Confession of Faith*. [1.6, Holy Scripture](https://www.the1689confession.com/1689/chapter-1) · [3.3–6, God's decree](https://www.the1689confession.com/chapter-3) · [6.3–4, the fall](https://www.the1689confession.com/chapter-6) · [9.3, free will](https://www.the1689confession.com/chapter-9) · [10.3, effectual calling](https://www.the1689confession.com/chapter-10) · [30.1, 30.7–8, the Lord's Supper](https://www.the1689confession.com/1689/chapter-30).
 - Cumberland Presbyterian Church (1814) [*Confession of Faith*](https://www.cumberland.org/hfcpc/1814.htm), III and X.3. Historical Foundation transcription.
 - Hodge, C. (1871) [*Systematic Theology*](https://www.ccel.org/ccel/h/hodge/theology1/cache/theology1.pdf#page=48), vol. I. §3.A, “What the Scriptures teach as to the Salvation of Men. Salvation of Infants.” See the paragraph beginning “All who die in infancy are saved.” CCEL digital edition, PDF pp. 48–49.
 
-**Source confidence.** HIGH for the wording and scope directly checked in the cited primary texts. The historical comparison samples five witnesses. It makes no claim of denominational consensus or historical priority. The scope of election remains an interpretive judgment open to challenge.
+**Source confidence.** HIGH for the wording and scope directly checked in the cited primary texts. The historical comparison in §6.2 samples five witnesses. It makes no claim of denominational consensus or historical priority. The scope of election remains an interpretive judgment open to challenge.
