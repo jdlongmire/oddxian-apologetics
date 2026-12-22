@@ -179,7 +179,7 @@ The Cumberland text is a close historical precedent for the scope proposed here.
 
 The case can now be stated in three stages.
 
-1. **Personal agency.** A person who has never been capable of apprehending any moral demand cannot intentionally repudiate a demand understood as binding. That judgment concerns a kind of personal act. Adamic guilt remains within the confessional framework (1689, 6.3–4).
+1. **Personal agency.** A person who has never been capable of apprehending any moral demand cannot intentionally repudiate a demand understood as binding. That judgment concerns a kind of personal act. Adamic guilt remains within the confessional framework (1689, 6.3–4).[^adamic-guilt]
 2. **Redemption.** Christ can redeem and the Spirit can give life to a person incapable of responding to outward preaching. Every such salvation rests on God's free election in Christ (Eph. 1:3–10, 2:1–10, 1689, 3.5–6, 10.3).
 3. **Extent.** The proposal is that God freely includes in that election every person who dies without ever attaining the relevant discernment. This is a judgment about the pattern of His mercy. The preceding propositions alone do not entail it.
 
@@ -313,3 +313,5 @@ Biblical references follow the *English Standard Version* (ESV). Scripture quota
 - Hodge, C. (1871) [*Systematic Theology*](https://www.ccel.org/ccel/h/hodge/theology1/cache/theology1.pdf#page=48), vol. I. §3.A, “What the Scriptures teach as to the Salvation of Men. Salvation of Infants.” See the paragraph beginning “All who die in infancy are saved.” CCEL digital edition, PDF pp. 48–49.
 
 **Source confidence.** HIGH for the wording and scope directly checked in the cited primary texts. The historical comparison in §6.2 samples five witnesses. It makes no claim of denominational consensus or historical priority. The scope of election remains an interpretive judgment open to challenge.
+
+[^adamic-guilt]: This paper follows the 1689 (6.3–4) in affirming imputed guilt. Some readers hold that we inherit death and corruption without bearing Adam's guilt (compare the Orthodox Church in America, [*St. Augustine & Original Sin*](https://www.oca.org/questions/teaching/st.-augustine-original-sin)). On that account, inherited guilt poses no further objection once personal repudiation is ruled out. On the confessional account, incapacity rules out that personal act while leaving the need for pardon intact. On either account, the judgment that Christ saves everyone in view rests on His welcome of children, Scripture's recognition of developing discernment and the Spirit's freedom (§§4–5, 7.3).
