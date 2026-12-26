@@ -11,6 +11,8 @@ A repository for Christian apologetics resources and development.
 | **AI Research** | [airesearchandphilosophy.substack.com](https://airesearchandphilosophy.substack.com) |
 | **ThinxAI** | [thinxai.net](https://thinxai.net) |
 
+**Governing layer:** oddXian publishing and media sits under the [Biblical Christian Designism](https://github.com/jdlongmire/biblical-christian-designism) federated head (JD Longmire direction, 2026-12-26); see its [repository index](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/REPOSITORIES.md). This registration is governance and index placement only: it changes no content, publication pipeline, Pages site, domain, doctrine, or publication approval, which remains JD Longmire's.
+
 ## About
 
 This repository contains research, arguments, and development materials for rigorous Christian apologetics. Rather than accepting mainstream cultural narratives uncritically, this work emphasizes logical argumentation and scriptural fidelity over cultural accommodation.
